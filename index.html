@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girls Nails</title>
+    <meta name="theme-color" content="#ff1493">
+    <link rel="manifest" href="manifest.json">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 25%, #ffb6c1 50%, #ffc0cb 75%, #ffe4e1 100%);
+            min-height: 100vh;
+            color: #333;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 182, 193, 0.4) 0%, transparent 50%),
+                radial-gradient(circle at 40% 60%, rgba(255, 105, 180, 0.3) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 1;
+            animation: sparkle 8s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.8; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+
+        .app-container {
+            max-width: 480px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+            min-height: 100vh;
+            box-shadow: 0 0 30px rgba(255, 20, 147, 0.3), 0 0 60px rgba(255, 105, 180, 0.2);
+            position: relative;
+            z-index: 2;
+            border: 2px solid rgba(255, 182, 193, 0.3);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 50%, #ffb6c1 100%);
+            color: white;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(255, 20, 147, 0.4), 0 0 40px rgba(255, 105, 180, 0.3);
+            border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .title-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .subtitle {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: -5px;
+        }
+
+        .subtitle-text {
+            font-size: 1rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 1px 1px 3px rgba(255, 20, 147, 0.5);
+            letter-spacing: 0.5px;
+            font-style: italic;
+        }
+
+        .flower-start,
+        .flower-end {
+            font-size: 1.2rem;
+            animation: flowerFloat 3s ease-in-out infinite;
+        }
+
+        .flower-start {
+            animation-delay: 0s;
+        }
+
+        .flower-end {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes flowerFloat {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-3px) rotate(5deg); }
+        }
+
+        .install-btn {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 50%, #ffb6c1 100%);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4);
+            margin: 10px auto;
+            animation: installPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes installPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 6px 25px rgba(255, 20, 147, 0.6); }
+        }
+
+        .install-btn:hover {
+            transform: translateY(-2px) scale(1.1);
+            box-shadow: 0 8px 30px rgba(255, 20, 147, 0.6);
+        }
+
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4);
+            animation: logoGlow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes logoGlow {
+            from { 
+                box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4), 0 0 20px rgba(255, 255, 255, 0.5);
+                transform: scale(1);
+            }
+            to { 
+                box-shadow: 0 6px 25px rgba(255, 20, 147, 0.6), 0 0 30px rgba(255, 255, 255, 0.8);
+                transform: scale(1.05);
+            }
+        }
+
+        .header h1 {
+            text-align: center;
+            margin: 0;
+            font-size: 1.8rem;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.5);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.5); }
+            to { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 30px rgba(255, 255, 255, 0.8); }
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .tab-btn {
+            background: linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(255,182,193,0.3) 100%);
+            border: 2px solid rgba(255,255,255,0.5);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+        }
+
+        .tab-btn:hover {
+            background: linear-gradient(135deg, rgba(255,255,255,0.4) 0%, rgba(255,182,193,0.4) 100%);
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 20, 147, 0.4);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            color: white;
+            border-color: white;
+            box-shadow: 0 6px 25px rgba(255, 20, 147, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+
+        .main-content {
+            padding: 20px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2 {
+            font-size: 1.5rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 50%, #ffb6c1 100%);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4), 0 0 30px rgba(255, 105, 180, 0.3);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 20, 147, 0.5), 0 0 40px rgba(255, 105, 180, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #ff69b4 0%, #ffb6c1 100%);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .photo-item {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(255, 20, 147, 0.3), 0 0 40px rgba(255, 105, 180, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            border: 3px solid rgba(255, 182, 193, 0.4);
+        }
+
+        .photo-item:hover {
+            transform: scale(1.08) rotate(1deg);
+            box-shadow: 0 15px 40px rgba(255, 20, 147, 0.4), 0 0 60px rgba(255, 105, 180, 0.3);
+            border-color: rgba(255, 20, 147, 0.6);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-item .delete-btn {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            opacity: 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.4);
+        }
+
+        .photo-item:hover .delete-btn {
+            opacity: 1;
+        }
+
+        .appointments-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .appointment-item {
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 50%, #ffb6c1 100%);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(255, 20, 147, 0.3), 0 0 40px rgba(255, 105, 180, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid rgba(255, 182, 193, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .appointment-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { transform: translate(-50%, -50%) rotate(0deg); }
+            50% { transform: translate(-30%, -30%) rotate(180deg); }
+        }
+
+        .appointment-item:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(255, 20, 147, 0.4), 0 0 60px rgba(255, 105, 180, 0.3);
+            border-color: rgba(255, 20, 147, 0.6);
+        }
+
+        .appointment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .appointment-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ff1493;
+            text-shadow: 1px 1px 2px rgba(255, 20, 147, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .appointment-datetime {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 5px;
+        }
+
+        .appointment-date {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .appointment-time {
+            background: linear-gradient(135deg, #ff69b4 0%, #ffb6c1 100%);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .appointment-notes {
+            color: #d63384;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+        }
+
+        .appointment-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .appointment-actions button {
+            padding: 5px 15px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .edit-btn {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+        }
+
+        .edit-btn:hover {
+            background: linear-gradient(135deg, #d63384 0%, #ff1493 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(255, 20, 147, 0.4);
+        }
+
+        .delete-btn {
+            background: linear-gradient(135deg, #ff69b4 0%, #ffb6c1 100%);
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .delete-btn:hover {
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 20, 147, 0.8) 0%, rgba(255, 105, 180, 0.8) 100%);
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+            border-radius: 25px;
+            padding: 30px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 20px 60px rgba(255, 20, 147, 0.4), 0 0 80px rgba(255, 105, 180, 0.3);
+            animation: modalSlideIn 0.3s ease;
+            border: 3px solid rgba(255, 182, 193, 0.5);
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-content h3 {
+            margin-bottom: 20px;
+            color: #ff1493;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            text-shadow: 1px 1px 2px rgba(255, 20, 147, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #d63384;
+            font-weight: 500;
+            text-shadow: 1px 1px 2px rgba(255, 20, 147, 0.2);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid rgba(255, 182, 193, 0.5);
+            border-radius: 15px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: inset 0 2px 10px rgba(255, 20, 147, 0.1);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #ff1493;
+            box-shadow: 0 0 20px rgba(255, 20, 147, 0.3), inset 0 2px 10px rgba(255, 20, 147, 0.1);
+            transform: scale(1.02);
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+        }
+
+        .photo-modal-content {
+            position: relative;
+            padding: 10px;
+            background: transparent;
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .photo-modal-content img {
+            width: 100%;
+            height: auto;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 15px;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        .close-btn:hover {
+            background: white;
+            transform: scale(1.1);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: #6b7280;
+        }
+
+        .empty-state-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+
+        .empty-state-text {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .empty-state-subtext {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 480px) {
+            .app-container {
+                max-width: 100%;
+            }
+            
+            .header {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.5rem;
+            }
+            
+            .main-content {
+                padding: 15px;
+            }
+            
+            .photo-grid {
+                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+                gap: 10px;
+            }
+            
+            .modal-content {
+                padding: 20px;
+                margin: 20px;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-content">
+                <div class="title-section">
+                    <div class="logo-container">
+                        <img src="./Flor.webp" alt="Girls Nails" class="logo-img" onerror="this.style.display='none'; this.parentElement.innerHTML='💅';">
+                    </div>
+                    <h1>Girls Nails</h1>
+                    <div class="subtitle">
+                        <span class="flower-start">🌸</span>
+                        <span class="subtitle-text">Bryanna Luque</span>
+                        <span class="flower-end">🌸</span>
+                    </div>
+                </div>
+                <!-- Botón de instalación -->
+                <button id="install-btn" class="install-btn" style="display: none;">
+                    <span>📱</span> Instalar App
+                </button>
+            </div>
+            <nav class="nav-tabs">
+                <button class="tab-btn active" data-tab="gallery">📸 Galería</button>
+                <button class="tab-btn" data-tab="schedule">💅 Turnos</button>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <!-- Galería Section -->
+            <section id="gallery" class="tab-content active">
+                <div class="section-header">
+                    <h2>Mi Galería de Uñas</h2>
+                    <button id="add-photo-btn" class="btn-primary">
+                        <span>➕</span> Agregar Foto
+                    </button>
+                </div>
+                <input type="file" id="photo-input" accept="image/*" multiple style="display: none;">
+                <div id="photo-grid" class="photo-grid">
+                    <!-- Las fotos se agregarán aquí dinámicamente -->
+                </div>
+            </section>
+
+            <!-- Agenda Section -->
+            <section id="schedule" class="tab-content">
+                <div class="section-header">
+                    <h2>Agenda de Turnos</h2>
+                    <button id="add-appointment-btn" class="btn-primary">
+                        <span>➕</span> Nuevo Turno
+                    </button>
+                </div>
+                <div id="appointments-list" class="appointments-list">
+                    <!-- Los turnos se agregarán aquí dinámicamente -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal para agregar turnos -->
+    <div id="appointment-modal" class="modal">
+        <div class="modal-content">
+            <h3>Nuevo Turno de Uñas</h3>
+            <form id="appointment-form">
+                <div class="form-group">
+                    <label for="appointment-name">Nombre:</label>
+                    <input type="text" id="appointment-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-date">Fecha:</label>
+                    <input type="date" id="appointment-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-time">Hora:</label>
+                    <input type="time" id="appointment-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="appointment-notes">Notas:</label>
+                    <textarea id="appointment-notes" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancel-appointment">Cancelar</button>
+                    <button type="submit" class="btn-primary">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal para ver fotos -->
+    <div id="photo-modal" class="modal">
+        <div class="modal-content photo-modal-content">
+            <button id="close-photo-modal" class="close-btn">&times;</button>
+            <img id="modal-photo" src="" alt="Foto ampliada">
+        </div>
+    </div>
+
+    <script>
+        class AppPersonal {
+            constructor() {
+                this.photos = JSON.parse(localStorage.getItem('photos')) || [];
+                this.appointments = JSON.parse(localStorage.getItem('appointments')) || [];
+                this.currentEditingId = null;
+                this.init();
+            }
+
+            init() {
+                this.setupEventListeners();
+                this.renderPhotos();
+                this.renderAppointments();
+                this.setupServiceWorker();
+                this.requestNotificationPermission();
+                this.setupInstallButton();
+            }
+
+            setupEventListeners() {
+                // Tabs navigation
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    btn.addEventListener('click', (e) => this.switchTab(e.target.dataset.tab));
+                });
+
+                // Photo functionality
+                document.getElementById('add-photo-btn').addEventListener('click', () => {
+                    document.getElementById('photo-input').click();
+                });
+
+                document.getElementById('photo-input').addEventListener('change', (e) => {
+                    this.handlePhotoUpload(e);
+                });
+
+                // Appointment functionality
+                document.getElementById('add-appointment-btn').addEventListener('click', () => {
+                    this.openAppointmentModal();
+                });
+
+                document.getElementById('appointment-form').addEventListener('submit', (e) => {
+                    this.handleAppointmentSubmit(e);
+                });
+
+                document.getElementById('cancel-appointment').addEventListener('click', () => {
+                    this.closeAppointmentModal();
+                });
+
+                // Photo modal
+                document.getElementById('close-photo-modal').addEventListener('click', () => {
+                    this.closePhotoModal();
+                });
+
+                document.getElementById('photo-modal').addEventListener('click', (e) => {
+                    if (e.target.id === 'photo-modal') {
+                        this.closePhotoModal();
+                    }
+                });
+
+                // Close modals on outside click
+                document.getElementById('appointment-modal').addEventListener('click', (e) => {
+                    if (e.target.id === 'appointment-modal') {
+                        this.closeAppointmentModal();
+                    }
+                });
+            }
+
+            switchTab(tabName) {
+                // Update buttons
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+
+                // Update content
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                document.getElementById(tabName).classList.add('active');
+            }
+
+            handlePhotoUpload(event) {
+                const files = Array.from(event.target.files);
+                
+                files.forEach(file => {
+                    if (file.type.startsWith('image/')) {
+                        const reader = new FileReader();
+                        reader.onload = (e) => {
+                            const photo = {
+                                id: Date.now() + Math.random(),
+                                src: e.target.result,
+                                name: file.name,
+                                date: new Date().toISOString()
+                            };
+                            this.photos.push(photo);
+                            this.savePhotos();
+                            this.renderPhotos();
+                            this.playSound('add');
+                        };
+                        reader.readAsDataURL(file);
+                    }
+                });
+
+                // Clear input
+                event.target.value = '';
+            }
+
+            renderPhotos() {
+                const photoGrid = document.getElementById('photo-grid');
+                
+                if (this.photos.length === 0) {
+                    photoGrid.innerHTML = `
+                        <div class="empty-state" style="grid-column: 1 / -1;">
+                            <div class="empty-state-icon">📸</div>
+                            <div class="empty-state-text">No hay fotos aún</div>
+                            <div class="empty-state-subtext">Toca "Agregar Foto" para comenzar</div>
+                        </div>
+                    `;
+                    return;
+                }
+
+                photoGrid.innerHTML = this.photos.map(photo => `
+                    <div class="photo-item" data-id="${photo.id}">
+                        <img src="${photo.src}" alt="${photo.name}" onclick="app.viewPhoto('${photo.id}')">
+                        <button class="delete-btn" onclick="app.deletePhoto('${photo.id}')">&times;</button>
+                    </div>
+                `).join('');
+            }
+
+            viewPhoto(photoId) {
+                const photo = this.photos.find(p => p.id == photoId);
+                if (photo) {
+                    document.getElementById('modal-photo').src = photo.src;
+                    document.getElementById('photo-modal').classList.add('active');
+                }
+            }
+
+            closePhotoModal() {
+                document.getElementById('photo-modal').classList.remove('active');
+            }
+
+            deletePhoto(photoId) {
+                if (confirm('¿Estás segura de que quieres eliminar esta foto?')) {
+                    this.photos = this.photos.filter(p => p.id != photoId);
+                    this.savePhotos();
+                    this.renderPhotos();
+                    this.playSound('delete');
+                }
+            }
+
+            savePhotos() {
+                localStorage.setItem('photos', JSON.stringify(this.photos));
+            }
+
+            openAppointmentModal(appointmentId = null) {
+                const modal = document.getElementById('appointment-modal');
+                const form = document.getElementById('appointment-form');
+                
+                if (appointmentId) {
+                    const appointment = this.appointments.find(a => a.id === appointmentId);
+                    if (appointment) {
+                        document.getElementById('appointment-name').value = appointment.name;
+                        document.getElementById('appointment-date').value = appointment.date;
+                        document.getElementById('appointment-time').value = appointment.time;
+                        document.getElementById('appointment-notes').value = appointment.notes || '';
+                        this.currentEditingId = appointmentId;
+                    }
+                } else {
+                    form.reset();
+                    this.currentEditingId = null;
+                }
+                
+                modal.classList.add('active');
+            }
+
+            closeAppointmentModal() {
+                document.getElementById('appointment-modal').classList.remove('active');
+                document.getElementById('appointment-form').reset();
+                this.currentEditingId = null;
+            }
+
+            handleAppointmentSubmit(event) {
+                event.preventDefault();
+                
+                const appointmentData = {
+                    name: document.getElementById('appointment-name').value,
+                    date: document.getElementById('appointment-date').value,
+                    time: document.getElementById('appointment-time').value,
+                    notes: document.getElementById('appointment-notes').value
+                };
+
+                if (this.currentEditingId) {
+                    // Edit existing appointment
+                    const index = this.appointments.findIndex(a => a.id === this.currentEditingId);
+                    if (index !== -1) {
+                        this.appointments[index] = {
+                            ...this.appointments[index],
+                            ...appointmentData
+                        };
+                    }
+                } else {
+                    // Add new appointment
+                    const appointment = {
+                        id: Date.now().toString(),
+                        ...appointmentData,
+                        createdAt: new Date().toISOString()
+                    };
+                    this.appointments.push(appointment);
+                }
+
+                this.saveAppointments();
+                this.renderAppointments();
+                this.closeAppointmentModal();
+                this.playSound('add');
+                this.scheduleNotification(appointmentData);
+            }
+
+            deleteAppointment(appointmentId) {
+                if (confirm('¿Estás segura de que quieres eliminar este turno?')) {
+                    this.appointments = this.appointments.filter(a => a.id !== appointmentId);
+                    this.saveAppointments();
+                    this.renderAppointments();
+                    this.playSound('delete');
+                }
+            }
+
+            renderAppointments() {
+                const appointmentsList = document.getElementById('appointments-list');
+                
+                if (this.appointments.length === 0) {
+                    appointmentsList.innerHTML = `
+                        <div class="empty-state">
+                            <div class="empty-state-icon">📅</div>
+                            <div class="empty-state-text">No hay turnos agendados</div>
+                            <div class="empty-state-subtext">Toca "Nuevo Turno" para agendar</div>
+                        </div>
+                    `;
+                    return;
+                }
+
+                // Sort appointments by date and time
+                const sortedAppointments = [...this.appointments].sort((a, b) => {
+                    const dateTimeA = new Date(`${a.date} ${a.time}`);
+                    const dateTimeB = new Date(`${b.date} ${b.time}`);
+                    return dateTimeA - dateTimeB;
+                });
+
+                appointmentsList.innerHTML = sortedAppointments.map(appointment => {
+                    const appointmentDate = new Date(appointment.date);
+                    const formattedDate = appointmentDate.toLocaleDateString('es-ES', {
+                        day: 'numeric',
+                        month: 'short',
+                        year: 'numeric'
+                    });
+                    
+                    const isPast = new Date(`${appointment.date} ${appointment.time}`) < new Date();
+                    
+                    return `
+                        <div class="appointment-item ${isPast ? 'past-appointment' : ''}">
+                            <div class="appointment-header">
+                                <div class="appointment-name">${appointment.name}</div>
+                                <div class="appointment-datetime">
+                                    <span class="appointment-date">${formattedDate}</span>
+                                    <span class="appointment-time">${appointment.time}</span>
+                                </div>
+                            </div>
+                            ${appointment.notes ? `<div class="appointment-notes">${appointment.notes}</div>` : ''}
+                            <div class="appointment-actions">
+                                <button class="edit-btn" onclick="app.openAppointmentModal('${appointment.id}')">Editar</button>
+                                <button class="delete-btn" onclick="app.deleteAppointment('${appointment.id}')">Eliminar</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            saveAppointments() {
+                localStorage.setItem('appointments', JSON.stringify(this.appointments));
+            }
+
+            playSound(type) {
+                try {
+                    const audio = new Audio();
+                    audio.volume = 0.3;
+                    
+                    if (type === 'add') {
+                        // Create a simple success sound using Web Audio API
+                        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                        const oscillator = audioContext.createOscillator();
+                        const gainNode = audioContext.createGain();
+                        
+                        oscillator.connect(gainNode);
+                        gainNode.connect(audioContext.destination);
+                        
+                        oscillator.frequency.value = 800;
+                        oscillator.type = 'sine';
+                        
+                        gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                        gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+                        
+                        oscillator.start(audioContext.currentTime);
+                        oscillator.stop(audioContext.currentTime + 0.1);
+                    } else if (type === 'delete') {
+                        // Create a simple delete sound
+                        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                        const oscillator = audioContext.createOscillator();
+                        const gainNode = audioContext.createGain();
+                        
+                        oscillator.connect(gainNode);
+                        gainNode.connect(audioContext.destination);
+                        
+                        oscillator.frequency.value = 400;
+                        oscillator.type = 'sine';
+                        
+                        gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                        gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+                        
+                        oscillator.start(audioContext.currentTime);
+                        oscillator.stop(audioContext.currentTime + 0.1);
+                    }
+                } catch (error) {
+                    console.log('Audio not supported');
+                }
+            }
+
+            scheduleNotification(appointmentData) {
+                if ('Notification' in window && Notification.permission === 'granted') {
+                    const appointmentDateTime = new Date(`${appointmentData.date} ${appointmentData.time}`);
+                    const now = new Date();
+                    
+                    // Schedule notification 15 minutes before appointment
+                    const notificationTime = new Date(appointmentDateTime.getTime() - 15 * 60000);
+                    
+                    if (notificationTime > now) {
+                        const timeUntilNotification = notificationTime.getTime() - now.getTime();
+                        
+                        setTimeout(() => {
+                            new Notification('Recordatorio de Turno - Girls Nails', {
+                                body: `Tienes un turno con ${appointmentData.name} en 15 minutos`,
+                                icon: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23ff1493" rx="20"/><text x="50" y="70" font-size="50" text-anchor="middle" fill="white">💅</text></svg>',
+                                tag: 'appointment-reminder'
+                            });
+                            
+                            this.playSound('notification');
+                        }, timeUntilNotification);
+                    }
+                }
+            }
+
+            requestNotificationPermission() {
+                if ('Notification' in window && Notification.permission === 'default') {
+                    Notification.requestPermission().then(permission => {
+                        if (permission === 'granted') {
+                            console.log('Notification permission granted');
+                        }
+                    });
+                }
+            }
+
+            setupServiceWorker() {
+                if ('serviceWorker' in navigator) {
+                    navigator.serviceWorker.register('/sw.js').then(registration => {
+                        console.log('ServiceWorker registration successful');
+                    }).catch(error => {
+                        console.log('ServiceWorker registration failed');
+                    });
+                }
+            }
+
+            setupInstallButton() {
+                const installBtn = document.getElementById('install-btn');
+                let deferredPrompt;
+
+                // Detectar si el navegador soporta instalación
+                window.addEventListener('beforeinstallprompt', (e) => {
+                    e.preventDefault();
+                    deferredPrompt = e;
+                    installBtn.style.display = 'flex';
+                });
+
+                // Botón de instalación
+                installBtn.addEventListener('click', async () => {
+                    if (deferredPrompt) {
+                        deferredPrompt.prompt();
+                        const { outcome } = await deferredPrompt.userChoice;
+                        if (outcome === 'accepted') {
+                            installBtn.style.display = 'none';
+                        }
+                        deferredPrompt = null;
+                    } else {
+                        // Método alternativo para Android
+                        this.createManualInstallGuide();
+                    }
+                });
+
+                // Si no soporta PWA, mostrar botón manual
+                setTimeout(() => {
+                    if (!deferredPrompt && !localStorage.getItem('installShown')) {
+                        installBtn.style.display = 'flex';
+                        localStorage.setItem('installShown', 'true');
+                    }
+                }, 2000);
+            }
+
+            createManualInstallGuide() {
+                const modal = document.createElement('div');
+                modal.className = 'modal active';
+                modal.innerHTML = `
+                    <div class="modal-content">
+                        <h3>📱 Cómo Instalar Girls Nails</h3>
+                        <div style="text-align: left; margin: 20px 0;">
+                            <p><strong>Para Android:</strong></p>
+                            <ol style="margin: 10px 0;">
+                                <li>Toca el menú (⋮) en Chrome</li>
+                                <li>Busca "Compartir"</li>
+                                <li>Toca "Agregar a pantalla de inicio"</li>
+                                <li>Confirma y listo 💅</li>
+                            </ol>
+                            <p><strong>Para iPhone:</strong></p>
+                            <ol style="margin: 10px 0;">
+                                <li>En Safari, toca compartir (cuadrado con flecha)</li>
+                                <li>"Agregar a pantalla de inicio"</li>
+                                <li>Toca "Agregar"</li>
+                            </ol>
+                        </div>
+                        <button class="btn-primary" onclick="this.closest('.modal').remove()">Entendido</button>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+            }
+        }
+
+        // Initialize app
+        const app = new AppPersonal();
+    </script>
+</body>
+</html>

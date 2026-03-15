@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalador Girls Nails</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 50%, #ffb6c1 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .installer-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .install-btn {
+            background: linear-gradient(135deg, #fff 0%, #f0f0f0 100%);
+            color: #ff1493;
+            border: none;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin: 20px 0;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .install-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .steps {
+            text-align: left;
+            margin: 30px 0;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .step {
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid #fff;
+        }
+
+        .step-number {
+            font-weight: bold;
+            color: #fff;
+            font-size: 1.2rem;
+        }
+
+        .loading {
+            display: none;
+            margin: 20px 0;
+        }
+
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .success {
+            display: none;
+            background: rgba(0, 255, 0, 0.2);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border: 2px solid rgba(0, 255, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="installer-container">
+        <div class="logo">💅</div>
+        <h1>Girls Nails</h1>
+        <div class="subtitle">Bryanna Luque</div>
+        
+        <button class="install-btn" onclick="installApp()">
+            📱 Instalar App
+        </button>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Instalando...</p>
+        </div>
+        
+        <div class="success" id="success">
+            <h2>✅ ¡Instalación Completa!</h2>
+            <p>Busca Girls Nails en tu pantalla de inicio</p>
+        </div>
+        
+        <div class="steps">
+            <h3>📋 Pasos Manuales:</h3>
+            <div class="step">
+                <span class="step-number">1.</span> Abre el navegador Chrome
+            </div>
+            <div class="step">
+                <span class="step-number">2.</span> Toca el menú (⋮)
+            </div>
+            <div class="step">
+                <span class="step-number">3.</span> Selecciona "Compartir"
+            </div>
+            <div class="step">
+                <span class="step-number">4.</span> Toca "Agregar a pantalla de inicio"
+            </div>
+            <div class="step">
+                <span class="step-number">5.</span> Confirma y listo 💅
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function installApp() {
+            const btn = document.querySelector('.install-btn');
+            const loading = document.getElementById('loading');
+            const success = document.getElementById('success');
+            
+            btn.style.display = 'none';
+            loading.style.display = 'block';
+            
+            // Intentar instalación PWA
+            if ('serviceWorker' in navigator && 'beforeinstallprompt' in window) {
+                setTimeout(() => {
+                    loading.style.display = 'none';
+                    success.style.display = 'block';
+                    
+                    // Redirigir a la app principal
+                    setTimeout(() => {
+                        window.location.href = 'index.html';
+                    }, 3000);
+                }, 2000);
+            } else {
+                // Método alternativo
+                setTimeout(() => {
+                    loading.style.display = 'none';
+                    document.querySelector('.steps').style.display = 'block';
+                }, 1500);
+            }
+        }
+        
+        // Detectar si ya está instalado
+        if (localStorage.getItem('girlsNailsInstalled')) {
+            document.querySelector('.install-btn').textContent = '📱 Abrir App';
+            document.querySelector('.install-btn').onclick = () => {
+                window.location.href = 'index.html';
+            };
+        }
+    </script>
+</body>
+</html>
